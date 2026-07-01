@@ -1,5 +1,3 @@
-from recovery import detect_file_type
-
 SECTOR_SIZE = 4
 
 def get_disk_size(path):
